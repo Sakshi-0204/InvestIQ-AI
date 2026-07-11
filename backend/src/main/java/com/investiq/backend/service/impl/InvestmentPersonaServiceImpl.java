@@ -1,4 +1,4 @@
-package com.investiq.backend.service;
+package com.investiq.backend.service.impl;
 
 import com.investiq.backend.dto.InvestmentPersonaRequest;
 import com.investiq.backend.dto.InvestmentPersonaResponse;
@@ -6,6 +6,8 @@ import com.investiq.backend.entity.InvestmentPersona;
 import com.investiq.backend.entity.User;
 import com.investiq.backend.repository.InvestmentPersonaRepository;
 import com.investiq.backend.repository.UserRepository;
+import com.investiq.backend.service.InvestmentPersonaService;
+
 import org.springframework.stereotype.Service;
 
 @Service
